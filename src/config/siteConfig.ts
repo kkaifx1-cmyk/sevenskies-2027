@@ -87,7 +87,7 @@ export const siteConfig = {
       targetAudience: "Siswa-siswi aktif SD/MI atau sederajat tingkat Nasional",
       links: {
         juknis: "https://drive.google.com/drive/folders/1unCMMZP8P-gmN0iUi1QvDMnN7QpIdB0t?usp=drive_link",
-        pendaftaran: "https://forms.gle/DQk7v1C28sHPwCi26",
+        pendaftaran: "https://docs.google.com/forms/d/e/1FAIpQLSfkLfjdZ5HJ2DZWT4ZAq2uJCandNlPl4hUkmLYxsVRVmYyylg/viewform?usp=header",
         pengumpulan: "https://forms.gle/SkxaQBuTKBKMnVkZA",
       },
       competitions: [
@@ -357,7 +357,7 @@ export const siteConfig = {
       targetAudience: "Siswa-siswi aktif SMP/MTs atau sederajat tingkat Nasional",
       links: {
         juknis: "https://drive.google.com/drive/folders/1sH2wJ3L_tIrUsejFX_FHGun--azltXey?usp=drive_link",
-        pendaftaran: "https://forms.gle/Auhk8BkRzFpj4jr18",
+        pendaftaran: "https://docs.google.com/forms/d/e/1FAIpQLSfkLfjdZ5HJ2DZWT4ZAq2uJCandNlPl4hUkmLYxsVRVmYyylg/viewform?usp=header",
         pengumpulan: "https://forms.gle/Nj7PrgGc4VUPjHVt7",
       },
       competitions: [
