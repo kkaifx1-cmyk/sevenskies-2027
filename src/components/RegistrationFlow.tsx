@@ -22,15 +22,15 @@ export default function RegistrationFlow() {
     },
     {
       number: "02",
-      title: "Isi Formulir Pendaftaran",
-      short: "Registrasi online delegasi resmi",
+      title: "Isi Formulir & Pembayaran",
+      short: "Registrasi online & verifikasi transfer",
       icon: FileEdit,
       details: [
-        "Buka tautan Formulir Pendaftaran resmi Seven Skies 2027.",
-        "Isi data diri peserta/tim, asal sekolah/madrasah, dan nomor kontak pembimbing.",
-        "Unggah bukti kartu pelajar atau surat tugas dari madrasah/sekolah.",
+        "Buka tautan Formulir Pendaftaran resmi Seven Skies 2027 sesuai jenjang Anda.",
+        "Transfer biaya pendaftaran: Bank Jago Syariah Rek. 5030 3669 7010 a.n. HAIKAL SYAHRIF (Rp 15.000 / tim LCCI, Rp 20.000 khusus Kaligrafi).",
+        "Isi data diri peserta/tim, asal sekolah/madrasah, dan unggah bukti transfer pembayaran resmi.",
       ],
-      tip: "Tips: Pastikan nomor WhatsApp yang dimasukkan aktif untuk verifikasi dan undangan grup lomba.",
+      tip: "Tips: Pastikan nominal dan nomor rekening tujuan tepat, serta simpan bukti transaksi untuk konfirmasi panitia.",
     },
     {
       number: "03",

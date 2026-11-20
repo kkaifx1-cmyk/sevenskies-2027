@@ -38,12 +38,23 @@ export default function Hero() {
 
         {/* Highlight 6 Lomba Badges */}
         <div className="flex flex-wrap items-center justify-center gap-2 mb-8 max-w-4xl">
-          {["LCCI", "Kaligrafi", "MHQ", "Mewarnai", "Adzan", "Dai Muda"].map((lomba) => (
+          {[
+            { name: "LCCI", note: "SD & SMP" },
+            { name: "MHQ", note: "SD & SMP" },
+            { name: "Adzan", note: "SD & SMP" },
+            { name: "Dai Muda", note: "SD & SMP" },
+            { name: "Mewarnai", note: "Khusus SD" },
+            { name: "Kaligrafi", note: "Khusus SMP" },
+          ].map((lomba) => (
             <span
-              key={lomba}
-              className="px-3.5 py-1.5 rounded-xl bg-royalBlue-800/80 border border-skyGlow-400/30 text-xs font-extrabold text-pureWhite shadow-sm hover:border-skyGlow-300 transition-colors"
+              key={lomba.name}
+              className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl bg-royalBlue-800/80 border border-skyGlow-400/30 text-xs font-extrabold text-pureWhite shadow-sm hover:border-skyGlow-300 transition-colors"
             >
-              ★ {lomba}
+              <span className="text-skyGlow-400">★</span>
+              <span>{lomba.name}</span>
+              <span className="text-[10px] font-medium text-skyGlow-200/90 px-1.5 py-0.5 rounded-md bg-royalBlue-900/90 border border-royalBlue-700">
+                {lomba.note}
+              </span>
             </span>
           ))}
         </div>
