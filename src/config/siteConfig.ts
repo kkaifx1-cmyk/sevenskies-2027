@@ -99,7 +99,7 @@ export const siteConfig = {
       official: "officialsevenskies27",
       rohis: "rohis_ifbs",
     },
-    twibbonUrl: "https://www.twibbonize.com/twibbon-seven-skies-2027",
+    twibbonUrl: "https://twb.nz/twibbon-seven-skies-2027-asy2",
   },
   jenjang: {
     sd: {

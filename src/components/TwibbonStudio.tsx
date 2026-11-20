@@ -38,7 +38,7 @@ export default function TwibbonStudio() {
             <div className="flex justify-center">
               <div className="relative w-full max-w-[340px] aspect-square rounded-2xl overflow-hidden border-2 border-skyGlow-400/40 shadow-2xl shadow-royalBlue-950/80 bg-royalBlue-950 transition-all duration-300 hover:border-skyGlow-300 hover:shadow-skyGlow-500/20">
                 <Image
-                  src="/twibbon-original.png"
+                  src="/twibbon-preview.jpg"
                   alt="Desain Twibbon Resmi Seven Skies 2027"
                   width={1024}
                   height={1024}
@@ -81,13 +81,13 @@ export default function TwibbonStudio() {
 
                 {/* Download Image Button */}
                 <a
-                  href="/twibbon-original.png"
+                  href="/twibbon-frame.png"
                   download="Twibbon-SevenSkies-2027.png"
                   className="py-3 px-4 rounded-xl font-heading font-bold text-xs sm:text-sm bg-royalBlue-850 hover:bg-royalBlue-800 text-royalBlue-200 hover:text-white border border-royalBlue-700 hover:border-skyGlow-400 flex items-center justify-center gap-2 transition-colors"
-                  title="Unduh Desain Gambar Twibbon"
+                  title="Unduh Desain Gambar Twibbon (PNG)"
                 >
                   <Download className="w-4 h-4 text-skyGlow-300" />
-                  <span>Unduh Gambar</span>
+                  <span>Unduh Frame PNG</span>
                 </a>
               </div>
 
