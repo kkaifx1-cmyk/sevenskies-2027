@@ -69,9 +69,31 @@ export const siteConfig = {
   },
   contacts: {
     whatsapp: {
-      number: "6285867264290",
-      displayNumber: "+62 858-6726-4290",
+      number: "6282220259158",
+      displayNumber: "+62 822-2025-9158",
       defaultMessage: "Halo Panitia Seven Skies 2027, saya ingin bertanya seputar pendaftaran lomba...",
+    },
+    personList: [
+      {
+        name: "Abdul Aziz Sumanto",
+        role: "Contact Person Utama",
+        phone: "082220259158",
+        displayPhone: "0822-2025-9158",
+        waLink: "https://wa.me/6282220259158",
+      },
+      {
+        name: "Faiz Hussain Mubarak",
+        role: "Contact Person Lomba",
+        phone: "0895429582826",
+        displayPhone: "0895-4295-82826",
+        waLink: "https://wa.me/62895429582826",
+      },
+    ],
+    rekening: {
+      bank: "Bank Jago Syariah",
+      nomor: "503036697010",
+      nomorFormatted: "5030 3669 7010",
+      atasNama: "Haekal Syahri Aufa Shiddiq",
     },
     instagram: {
       official: "officialsevenskies27",
@@ -138,11 +160,11 @@ export const siteConfig = {
           rekening: {
             bank: "Bank Jago Syariah",
             nomor: "5030 3669 7010",
-            atasNama: "HAIKAL SYAHRIF",
+            atasNama: "Haekal Syahri Aufa Shiddiq",
           },
           contacts: [
-            { name: "Aziz", phone: "082220259158", waLink: "https://wa.me/6282220259158" },
-            { name: "Faiz", phone: "0895429582826", waLink: "https://wa.me/62895429582826" },
+            { name: "Abdul Aziz Sumanto", phone: "082220259158", waLink: "https://wa.me/6282220259158" },
+            { name: "Faiz Hussain Mubarak", phone: "0895429582826", waLink: "https://wa.me/62895429582826" },
           ],
         },
         {
@@ -188,11 +210,11 @@ export const siteConfig = {
           rekening: {
             bank: "Bank Jago Syariah",
             nomor: "5030 3669 7010",
-            atasNama: "HAIKAL SYAHRIF",
+            atasNama: "Haekal Syahri Aufa Shiddiq",
           },
           contacts: [
-            { name: "Aziz", phone: "082220259158", waLink: "https://wa.me/6282220259158" },
-            { name: "Faiz", phone: "0895429582826", waLink: "https://wa.me/62895429582826" },
+            { name: "Abdul Aziz Sumanto", phone: "082220259158", waLink: "https://wa.me/6282220259158" },
+            { name: "Faiz Hussain Mubarak", phone: "0895429582826", waLink: "https://wa.me/62895429582826" },
           ],
         },
         {
@@ -239,10 +261,10 @@ export const siteConfig = {
           rekening: {
             bank: "Bank Jago Syariah",
             nomor: "5030 3669 7010",
-            atasNama: "HAIKAL SYAHRIF",
+            atasNama: "Haekal Syahri Aufa Shiddiq",
           },
           contacts: [
-            { name: "Aziz", phone: "082220259158", waLink: "https://wa.me/6282220259158" },
+            { name: "Abdul Aziz Sumanto", phone: "082220259158", waLink: "https://wa.me/6282220259158" },
             { name: "Rasyid", phone: "085141638235", waLink: "https://wa.me/6285141638235" },
           ],
         },
@@ -290,11 +312,11 @@ export const siteConfig = {
           rekening: {
             bank: "Bank Jago Syariah",
             nomor: "5030 3669 7010",
-            atasNama: "HAIKAL SYAHRIF",
+            atasNama: "Haekal Syahri Aufa Shiddiq",
           },
           contacts: [
-            { name: "Aziz", phone: "082220259158", waLink: "https://wa.me/6282220259158" },
-            { name: "Faiz", phone: "0895429582826", waLink: "https://wa.me/62895429582826" },
+            { name: "Abdul Aziz Sumanto", phone: "082220259158", waLink: "https://wa.me/6282220259158" },
+            { name: "Faiz Hussain Mubarak", phone: "0895429582826", waLink: "https://wa.me/62895429582826" },
           ],
         },
         {
@@ -341,11 +363,11 @@ export const siteConfig = {
           rekening: {
             bank: "Bank Jago Syariah",
             nomor: "5030 3669 7010",
-            atasNama: "HAIKAL SYAHRIF",
+            atasNama: "Haekal Syahri Aufa Shiddiq",
           },
           contacts: [
-            { name: "Aziz", phone: "082220259158", waLink: "https://wa.me/6282220259158" },
-            { name: "Faiz", phone: "0895429582826", waLink: "https://wa.me/62895429582826" },
+            { name: "Abdul Aziz Sumanto", phone: "082220259158", waLink: "https://wa.me/6282220259158" },
+            { name: "Faiz Hussain Mubarak", phone: "0895429582826", waLink: "https://wa.me/62895429582826" },
           ],
         },
       ],
@@ -407,11 +429,11 @@ export const siteConfig = {
           rekening: {
             bank: "Bank Jago Syariah",
             nomor: "5030 3669 7010",
-            atasNama: "HAIKAL SYAHRIF",
+            atasNama: "Haekal Syahri Aufa Shiddiq",
           },
           contacts: [
-            { name: "Aziz", phone: "082220259158", waLink: "https://wa.me/6282220259158" },
-            { name: "Faiz", phone: "0895429582826", waLink: "https://wa.me/62895429582826" },
+            { name: "Abdul Aziz Sumanto", phone: "082220259158", waLink: "https://wa.me/6282220259158" },
+            { name: "Faiz Hussain Mubarak", phone: "0895429582826", waLink: "https://wa.me/62895429582826" },
           ],
         },
         {
@@ -457,11 +479,11 @@ export const siteConfig = {
           rekening: {
             bank: "Bank Jago Syariah",
             nomor: "5030 3669 7010",
-            atasNama: "HAIKAL SYAHRIF",
+            atasNama: "Haekal Syahri Aufa Shiddiq",
           },
           contacts: [
-            { name: "Aziz", phone: "082220259158", waLink: "https://wa.me/6282220259158" },
-            { name: "Faiz", phone: "0895429582826", waLink: "https://wa.me/62895429582826" },
+            { name: "Abdul Aziz Sumanto", phone: "082220259158", waLink: "https://wa.me/6282220259158" },
+            { name: "Faiz Hussain Mubarak", phone: "0895429582826", waLink: "https://wa.me/62895429582826" },
           ],
         },
         {
@@ -508,11 +530,11 @@ export const siteConfig = {
           rekening: {
             bank: "Bank Jago Syariah",
             nomor: "5030 3669 7010",
-            atasNama: "HAIKAL SYAHRIF",
+            atasNama: "Haekal Syahri Aufa Shiddiq",
           },
           contacts: [
-            { name: "Aziz", phone: "082220259158", waLink: "https://wa.me/6282220259158" },
-            { name: "Faiz", phone: "0895429582826", waLink: "https://wa.me/62895429582826" },
+            { name: "Abdul Aziz Sumanto", phone: "082220259158", waLink: "https://wa.me/6282220259158" },
+            { name: "Faiz Hussain Mubarak", phone: "0895429582826", waLink: "https://wa.me/62895429582826" },
           ],
         },
         {
@@ -559,11 +581,11 @@ export const siteConfig = {
           rekening: {
             bank: "Bank Jago Syariah",
             nomor: "5030 3669 7010",
-            atasNama: "HAIKAL SYAHRIF",
+            atasNama: "Haekal Syahri Aufa Shiddiq",
           },
           contacts: [
-            { name: "Aziz", phone: "082220259158", waLink: "https://wa.me/6282220259158" },
-            { name: "Faiz", phone: "0895429582826", waLink: "https://wa.me/62895429582826" },
+            { name: "Abdul Aziz Sumanto", phone: "082220259158", waLink: "https://wa.me/6282220259158" },
+            { name: "Faiz Hussain Mubarak", phone: "0895429582826", waLink: "https://wa.me/62895429582826" },
           ],
         },
         {
@@ -610,11 +632,11 @@ export const siteConfig = {
           rekening: {
             bank: "Bank Jago Syariah",
             nomor: "5030 3669 7010",
-            atasNama: "HAIKAL SYAHRIF",
+            atasNama: "Haekal Syahri Aufa Shiddiq",
           },
           contacts: [
-            { name: "Aziz", phone: "082220259158", waLink: "https://wa.me/6282220259158" },
-            { name: "Faiz", phone: "0895429582826", waLink: "https://wa.me/62895429582826" },
+            { name: "Abdul Aziz Sumanto", phone: "082220259158", waLink: "https://wa.me/6282220259158" },
+            { name: "Faiz Hussain Mubarak", phone: "0895429582826", waLink: "https://wa.me/62895429582826" },
           ],
         },
       ],
@@ -627,7 +649,7 @@ export const siteConfig = {
     },
     {
       q: "Ke mana rekening pembayaran pendaftaran lomba ditransfer?",
-      a: "Seluruh pembayaran resmi ditransfer ke rekening: Bank Jago Syariah Rek. 5030 3669 7010 a.n. HAIKAL SYAHRIF. Bukti transfer diunggah saat mengisi formulir pendaftaran.",
+      a: "Seluruh pembayaran resmi ditransfer ke rekening: Bank Jago Syariah Rek. 5030 3669 7010 a.n. Haekal Syahri Aufa Shiddiq. Bukti transfer diunggah saat mengisi formulir pendaftaran.",
     },
     {
       q: "Apa saja pembagian cabang lomba berdasarkan jenjang pendidikan?",
@@ -647,7 +669,7 @@ export const siteConfig = {
     },
     {
       q: "Siapa narahubung resmi panitia jika ada kendala pendaftaran?",
-      a: "Anda dapat menghubungi Contact Person resmi: Aziz (082220259158), Faiz (0895429582826), atau Rasyid (085141638235 - khusus Adzan SD), serta DM Instagram @officialsevenskies27.",
+      a: "Anda dapat menghubungi Contact Person resmi: Abdul Aziz Sumanto (082220259158), Faiz Hussain Mubarak (0895429582826), atau Rasyid (085141638235 - khusus Adzan SD), serta DM Instagram @officialsevenskies27.",
     },
   ],
 };

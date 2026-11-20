@@ -205,7 +205,7 @@ export default function CompetitionHub() {
                 Pendaftaran Online
               </h3>
               <p className="text-xs sm:text-sm text-royalBlue-100 leading-relaxed mb-4">
-                Registrasi resmi peserta lomba {currentData.title}. Transfer ke Bank Jago Syariah Rek. <strong>5030 3669 7010</strong> a.n. HAIKAL SYAHRIF.
+                Registrasi resmi peserta lomba {currentData.title}. Transfer ke Bank Jago Syariah Rek. <strong>5030 3669 7010</strong> a.n. Haekal Syahri Aufa Shiddiq.
               </p>
             </div>
 

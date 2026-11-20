@@ -27,7 +27,7 @@ export default function RegistrationFlow() {
       icon: FileEdit,
       details: [
         "Buka tautan Formulir Pendaftaran resmi Seven Skies 2027 sesuai jenjang Anda.",
-        "Transfer biaya pendaftaran: Bank Jago Syariah Rek. 5030 3669 7010 a.n. HAIKAL SYAHRIF (Rp 15.000 / tim LCCI, Rp 20.000 khusus Kaligrafi).",
+        "Transfer biaya pendaftaran: Bank Jago Syariah Rek. 5030 3669 7010 a.n. Haekal Syahri Aufa Shiddiq (Rp 15.000 / tim LCCI, Rp 20.000 khusus Kaligrafi).",
         "Isi data diri peserta/tim, asal sekolah/madrasah, dan unggah bukti transfer pembayaran resmi.",
       ],
       tip: "Tips: Pastikan nominal dan nomor rekening tujuan tepat, serta simpan bukti transaksi untuk konfirmasi panitia.",
