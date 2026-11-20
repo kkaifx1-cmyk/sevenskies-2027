@@ -43,7 +43,7 @@ export const siteConfig = {
       defaultMessage: "Halo Panitia Seven Skies 2027, saya ingin bertanya seputar pendaftaran lomba...",
     },
     instagram: {
-      official: "officialsevenskies26",
+      official: "officialsevenskies27",
       rohis: "rohis_ifbs",
     },
     twibbonUrl: "https://www.twibbonize.com/twibbon-seven-skies-2027",
@@ -195,7 +195,7 @@ export const siteConfig = {
     },
     {
       q: "Siapa kontak resmi panitia jika ada kendala?",
-      a: "Anda dapat menghubungi WhatsApp resmi panitia di +62 858-6726-4290 atau DM Instagram @officialsevenskies26.",
+      a: "Anda dapat menghubungi WhatsApp resmi panitia di +62 858-6726-4290 atau DM Instagram @officialsevenskies27.",
     },
   ],
 };
