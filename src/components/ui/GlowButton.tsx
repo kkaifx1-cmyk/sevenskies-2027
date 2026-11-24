@@ -6,7 +6,7 @@ import { cn } from "@/lib/utils";
 interface GlowButtonProps {
   children: React.ReactNode;
   href?: string;
-  onClick?: () => void;
+  onClick?: (e?: React.MouseEvent<HTMLAnchorElement | HTMLButtonElement>) => void;
   className?: string;
   variant?: "royal" | "white" | "sky" | "secondary";
   target?: string;
@@ -152,6 +152,7 @@ export default function GlowButton({
         href={href}
         target={target}
         rel={rel}
+        onClick={onClick}
         onMouseEnter={() => setIsHovered(true)}
         onMouseLeave={() => setIsHovered(false)}
         style={dynamicStyles}

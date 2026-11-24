@@ -10,12 +10,50 @@ export default function Navbar() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
   useEffect(() => {
+    // Prevent automatic jump to bottom/hash on refresh or initial load
+    if (typeof window !== "undefined") {
+      if ("scrollRestoration" in window.history) {
+        window.history.scrollRestoration = "manual";
+      }
+      if (window.location.hash) {
+        window.history.replaceState(null, "", window.location.pathname);
+        window.scrollTo(0, 0);
+      }
+    }
+
     const handleScroll = () => {
       setIsScrolled(window.scrollY > 20);
     };
     window.addEventListener("scroll", handleScroll);
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
+
+  const scrollToSection = (e: React.MouseEvent<HTMLAnchorElement>, href: string) => {
+    e.preventDefault();
+    setMobileMenuOpen(false);
+
+    if (href === "#hero") {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+      window.history.replaceState(null, "", window.location.pathname);
+      return;
+    }
+
+    const targetId = href.replace("#", "");
+    const targetElement = document.getElementById(targetId);
+    if (targetElement) {
+      const navOffset = 85;
+      const elementPosition = targetElement.getBoundingClientRect().top;
+      const targetPosition = elementPosition + window.pageYOffset - navOffset;
+
+      window.scrollTo({
+        top: targetPosition,
+        behavior: "smooth",
+      });
+
+      // Keep clean URL so reloads don't jump down
+      window.history.replaceState(null, "", window.location.pathname);
+    }
+  };
 
   const navLinks = [
     { name: "Beranda", href: "#hero" },
@@ -39,6 +77,7 @@ export default function Navbar() {
           {/* Brand Logo - Blue & White Official Logo */}
           <a
             href="#hero"
+            onClick={(e) => scrollToSection(e, "#hero")}
             className="flex items-center gap-3 group focus:outline-none"
           >
             <div className="w-11 h-11 rounded-2xl bg-pureWhite p-1 shadow-md border border-skyGlow-400/50 overflow-hidden flex items-center justify-center shrink-0 transition-transform duration-200 group-hover:scale-105">
@@ -67,6 +106,7 @@ export default function Navbar() {
               <a
                 key={link.name}
                 href={link.href}
+                onClick={(e) => scrollToSection(e, link.href)}
                 className="px-3.5 py-1.5 text-xs font-semibold text-royalBlue-100 hover:text-white hover:bg-royalBlue-700/60 rounded-full transition-colors duration-150"
               >
                 {link.name}
@@ -78,6 +118,9 @@ export default function Navbar() {
           <div className="hidden md:flex items-center gap-3">
             <GlowButton
               href="#lomba"
+              onClick={(e) => {
+                if (e) scrollToSection(e as unknown as React.MouseEvent<HTMLAnchorElement>, "#lomba");
+              }}
               variant="royal"
               className="text-xs px-4 py-2"
             >
@@ -106,7 +149,7 @@ export default function Navbar() {
               <a
                 key={link.name}
                 href={link.href}
-                onClick={() => setMobileMenuOpen(false)}
+                onClick={(e) => scrollToSection(e, link.href)}
                 className="px-3 py-2.5 rounded-lg text-sm font-semibold text-royalBlue-100 hover:bg-royalBlue-800 hover:text-white transition-colors"
               >
                 {link.name}
@@ -115,7 +158,7 @@ export default function Navbar() {
             <div className="pt-3 border-t border-royalBlue-800 flex flex-col gap-2">
               <a
                 href="#lomba"
-                onClick={() => setMobileMenuOpen(false)}
+                onClick={(e) => scrollToSection(e, "#lomba")}
                 className="w-full text-center py-2.5 rounded-xl text-sm font-bold bg-royalBlue-600 hover:bg-royalBlue-500 text-white transition-colors shadow-lg shadow-royalBlue-600/30"
               >
                 Daftar Lomba 2027

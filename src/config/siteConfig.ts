@@ -108,9 +108,9 @@ export const siteConfig = {
       subtitle: "Kategori Pelajar Tingkat Dasar",
       targetAudience: "Siswa-siswi aktif SD/MI atau sederajat tingkat Nasional",
       links: {
-        juknis: "https://drive.google.com/drive/folders/1unCMMZP8P-gmN0iUi1QvDMnN7QpIdB0t?usp=drive_link",
+        juknis: "https://drive.google.com/drive/folders/1j0EditmE5MGPg5mEkQrLRTq4_AcGqd3P",
         pendaftaran: "https://docs.google.com/forms/d/e/1FAIpQLSfkLfjdZ5HJ2DZWT4ZAq2uJCandNlPl4hUkmLYxsVRVmYyylg/viewform?usp=header",
-        pengumpulan: "https://forms.gle/SkxaQBuTKBKMnVkZA",
+        pengumpulan: "https://forms.gle/Cfc6J1uet6fKeugT6",
       },
       competitions: [
         {
@@ -380,7 +380,7 @@ export const siteConfig = {
       links: {
         juknis: "https://drive.google.com/drive/folders/1sH2wJ3L_tIrUsejFX_FHGun--azltXey?usp=drive_link",
         pendaftaran: "https://docs.google.com/forms/d/e/1FAIpQLSfkLfjdZ5HJ2DZWT4ZAq2uJCandNlPl4hUkmLYxsVRVmYyylg/viewform?usp=header",
-        pengumpulan: "https://forms.gle/Nj7PrgGc4VUPjHVt7",
+        pengumpulan: "https://forms.gle/tQ68V9KGx3AfNBNU7",
       },
       competitions: [
         {

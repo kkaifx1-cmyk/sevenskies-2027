@@ -6,6 +6,21 @@ import { siteConfig } from "@/config/siteConfig";
 import GlowButton from "@/components/ui/GlowButton";
 
 export default function Hero() {
+  const smoothScrollTo = (e: React.MouseEvent, targetId: string) => {
+    e.preventDefault();
+    const el = document.getElementById(targetId);
+    if (el) {
+      const navOffset = 85;
+      const elementPosition = el.getBoundingClientRect().top;
+      const targetPosition = elementPosition + window.pageYOffset - navOffset;
+      window.scrollTo({
+        top: targetPosition,
+        behavior: "smooth",
+      });
+      window.history.replaceState(null, "", window.location.pathname);
+    }
+  };
+
   return (
     <section
       id="hero"
@@ -68,6 +83,7 @@ export default function Hero() {
         <div className="flex flex-wrap items-center justify-center gap-4 w-full sm:w-auto mb-12">
           <GlowButton
             href="#lomba"
+            onClick={(e) => e && smoothScrollTo(e, "lomba")}
             variant="royal"
             className="w-full sm:w-auto px-7 py-3.5 text-sm"
           >
@@ -78,6 +94,7 @@ export default function Hero() {
 
           <GlowButton
             href="#lomba"
+            onClick={(e) => e && smoothScrollTo(e, "lomba")}
             variant="secondary"
             className="w-full sm:w-auto px-6 py-3.5 text-sm"
           >
@@ -87,6 +104,7 @@ export default function Hero() {
 
           <GlowButton
             href="#twibbon"
+            onClick={(e) => e && smoothScrollTo(e, "twibbon")}
             variant="sky"
             className="w-full sm:w-auto px-5 py-3.5 text-sm"
           >
@@ -122,6 +140,7 @@ export default function Hero() {
         {/* Scroll Down */}
         <a
           href="#about"
+          onClick={(e) => smoothScrollTo(e, "about")}
           className="mt-12 text-royalBlue-300 hover:text-white transition-colors animate-bounce p-2"
           aria-label="Scroll down to About Section"
         >

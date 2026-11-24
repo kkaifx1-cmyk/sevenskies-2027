@@ -50,7 +50,7 @@ export default function Footer() {
   ];
 
   return (
-    <footer id="kontak" className="pt-20 pb-12 border-t border-royalBlue-800 bg-royalBlue-950 relative">
+    <footer id="kontak" className="pt-20 pb-12 border-t border-royalBlue-800 bg-royalBlue-950 relative scroll-mt-20">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 mb-16">
           {/* Brand & Organization */}
