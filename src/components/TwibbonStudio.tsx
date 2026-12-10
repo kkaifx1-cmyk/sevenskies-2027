@@ -1,9 +1,10 @@
-"use client";
+﻿"use client";
 
 import { useState } from "react";
 import Image from "next/image";
 import { Camera, ExternalLink, Download, Copy, Check, Sparkles } from "lucide-react";
 import { siteConfig } from "@/config/siteConfig";
+import CaptionPanel from "@/components/CaptionPanel";
 
 export default function TwibbonStudio() {
   const [isCopied, setIsCopied] = useState(false);
@@ -118,6 +119,9 @@ export default function TwibbonStudio() {
             </div>
           </div>
         </div>
+
+        {/* Caption Panel */}
+        <CaptionPanel captionTemplate={siteConfig.twibbon.captionTemplate} />
       </div>
     </section>
   );

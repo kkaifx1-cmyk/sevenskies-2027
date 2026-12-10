@@ -101,6 +101,10 @@ export const siteConfig = {
     },
     twibbonUrl: "https://twb.nz/twibbon-seven-skies-2027-asy2",
   },
+
+  twibbon: {
+    captionTemplate: "🌌 THE SKY IS WAITING, ARE YOU READY? 🚀\n\nHalo! Perkenalkan, aku [Nama] dari [Asal Sekolah]. Siap menjadi bagian dari keseruan SEVEN SKIES 2027! 🔥\n\nSaatnya tunjukkan potensi dan jadilah bagian dari perjalanan seru SEVEN SKIES 2027! ✨\n\nBukan sekadar ajang perlombaan, SEVEN SKIES 2027 hadir sebagai wadah bagi generasi muda untuk mengembangkan potensi, mengasah kemampuan, menambah pengalaman, serta membangun keberanian dan integritas diri. 💫\n\nMulai dari berbagai kompetisi menarik, workshop inspiratif, hingga seminar yang penuh wawasan. Ada banyak kesempatan untuk belajar, berkarya, berkompetisi, dan bertemu dengan teman-teman hebat dari berbagai daerah! 🔥\n\nJangan lewatkan kesempatan ini! Persiapkan dirimu, ajak teman-temanmu, dan ambil bagian dalam keseruan SEVEN SKIES 2027. Siapa tahu, inilah waktunya kamu menunjukkan kemampuan terbaikmu! 🏆\n\n📅 3–5 Januari 2027\n\n📍 SMA Ihsanul Fikri Mungkid\n\nPantau informasi dan update selengkapnya melalui:\n\n📲 Instagram: @officialsevenskies27\n\nSEVEN SKIES 2027\n\n#sevenskies27 #rohis #lomba #islami #ifbs",
+  },
   jenjang: {
     sd: {
       id: "sd",
